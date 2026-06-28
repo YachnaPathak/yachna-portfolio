@@ -184,23 +184,14 @@ nav {
   background: var(--bg3);
   border: 1.5px solid var(--border);
   overflow: hidden;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
-  gap: 0.7rem;
   position: relative;
 }
 .hero-photo img {
   width: 100%; height: 100%;
   object-fit: cover;
-  position: absolute; inset: 0;
+  display: block;
 }
-.hero-photo-placeholder {
-  display: flex; flex-direction: column;
-  align-items: center; gap: 0.6rem;
-  color: var(--text-dim);
-}
-.hero-photo-placeholder svg { width: 40px; height: 40px; opacity: 0.4; }
-.hero-photo-placeholder span { font-size: 0.72rem; text-align: center; line-height: 1.4; max-width: 120px; }
+>>>>>>> 654a446 (Add portfolio site with profile image)
 .hero-photo::after {
   content: '';
   position: absolute; bottom: -8px; right: -8px;
